@@ -40,7 +40,7 @@ I enjoy building software applications, solving programming problems, and explor
 ### 📫 Connect With Me
 
 - **GitHub:** [@Kajal0904](https://github.com/Kajal0904)
-- **LinkedIn:** Add your LinkedIn profile URL here
+- **LinkedIn:** https://www.linkedin.com/in/kajal-rana-6393b5290
 
 ---
 
