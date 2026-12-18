@@ -1,12 +1,14 @@
 # Hi, I'm Kajal Rana 👋
 
-###Software Developer | C++ | Python | React.js | Node.js | AI/ML
+### Software Developer | Computer Science Undergraduate | AI/ML Enthusiast
 
 🎓 B.Tech Computer Science & Engineering student at **IIIT Bhagalpur (2023–2027)**.
 
-I enjoy building software applications, solving programming problems, and exploring Artificial Intelligence and Machine Learning.
+I enjoy building software applications, solving programming problems, and exploring Artificial Intelligence and Machine Learning. I'm passionate about developing practical solutions through technology and continuously improving my technical skills.
 
-### 💻 Technical Skills
+---
+
+## 💻 Technical Skills
 
 - **Languages:** C++, Python, JavaScript, SQL
 - **Frontend:** React.js, HTML, CSS
@@ -15,48 +17,62 @@ I enjoy building software applications, solving programming problems, and explor
 - **AI/ML:** TensorFlow, Keras, Scikit-learn, Pandas, NumPy
 - **Tools:** Git, GitHub, VS Code
 
-### 🚀 Featured Projects
+---
 
-**1. Potato Leaf Disease Detection**
+## 🚀 Featured Projects
+
+### 1. Potato Leaf Disease Detection
 - Developed a CNN-based image classification model using TensorFlow and Keras.
-- Achieved 93% validation accuracy on 5,000+ images.
+- Achieved **93% validation accuracy** on 5,000+ images.
+- Implemented image preprocessing, model training, and disease classification.
 
-**2. Discover Flats – Full-Stack Property Platform**
-- Developed a property discovery platform using React.js, Node.js and MongoDB.
-- Implemented authentication, REST APIs and property management features.
+🔗 [View Repository](https://github.com/Kajal0904/potato-leaf-disease-prediction)
 
-**3. AI Candidate Screening Voice Agent**
-- Developed a voice-based candidate screening application using Python and Gemini.
-- Integrated speech-to-text and text-to-speech workflows.
+### 2. Discover Flats – Full-Stack Property Platform
+- Developed a full-stack property discovery platform using React.js, Node.js, and MongoDB.
+- Integrated JWT authentication, Cloudinary, and Leaflet for secure access, image management, and location-based property discovery.
 
-**4. Smart Traffic Accident Risk Prediction**
-- Developed an accident risk prediction system using Machine Learning, Fuzzy Logic and Bayesian Networks.
+🔗 [View Repository](https://github.com/Kajal0904/Flatease)
 
-### 🏆 Achievements
+### 3. AI-Powered Prospecting Assistant
+- Developed an AI-powered prospecting platform using FastAPI and React to automate company research, lead discovery, and business intelligence workflows.
+- Integrated AI-powered search and data retrieval capabilities to streamline prospect identification and company analysis.
 
-- National Semi-finalist – Flipkart GRiD 7.0 (Software Development Track).
-- Qualified GATE 2026 – Computer Science & Information Technology.
+🔒 Private Repository
 
-### 📫 Connect With Me
+### 4. Smart Traffic Accident Risk Prediction
+- Developed an accident risk prediction system combining Machine Learning, Fuzzy Logic, and Bayesian Belief Networks.
+- Applied Decision Tree and Random Forest models with probabilistic reasoning to analyze traffic and road conditions.
 
-- **GitHub:** [@Kajal0904](https://github.com/Kajal0904)
-- **LinkedIn:** https://www.linkedin.com/in/kajal-rana-6393b5290
+🔗 [View Repository](https://github.com/Kajal0904/traffic-accident-risk-prediction)
+
+### 5. AI-Powered Candidate Screening Voice Agent
+- Developed an AI-powered voice agent using Python and Gemini for automated candidate screening.
+- Integrated speech-to-text, text-to-speech, and conversational AI for interactive candidate assessments.
+
+🔗 [View Repository](https://github.com/Kajal0904/Voice-Agent)
+
+### 6. Bangalore House Price Prediction
+- Developed a Machine Learning model to predict house prices using Bengaluru housing data.
+- Performed data analysis, preprocessing, and predictive modeling to estimate property prices.
+
+🔗 [View Repository](https://github.com/Kajal0904/Bangalore-House-Price-Prediction)
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 🏆 Achievements
 
-<!--
-**Kajal0904/Kajal0904** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- National Semi-Finalist – Flipkart GRID 7.0 (Software Development Track).
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
+## 🌐 Connect With Me
+
+- **LinkedIn:** [Kajal Rana](https://www.linkedin.com/in/kajal-rana-6393b5290)
+- **GitHub:** [Kajal0904](https://github.com/Kajal0904)
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
 - ⚡ Fun fact: ...
 -->
