@@ -1,6 +1,6 @@
 # Hi, I'm Kajal Rana 👋
 
-### Software Developer | Computer Science Undergraduate | AI/ML Enthusiast
+###Software Developer | C++ | Python | React.js | Node.js | AI/ML
 
 🎓 B.Tech Computer Science & Engineering student at **IIIT Bhagalpur (2023–2027)**.
 
